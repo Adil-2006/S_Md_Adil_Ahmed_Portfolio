@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 410" role="img">
+  <rect width="900" height="410" rx="10" fill="#151917"/>
+  <g fill="#8f9b91" font-family="monospace" font-size="12" letter-spacing="1">
+    <text x="54" y="50">UPLOAD</text><text x="244" y="50">API + PROCESSING</text><text x="480" y="50">REVIEW</text><text x="700" y="50">DOCUMENT</text>
+  </g>
+  <g fill="#1b211e" stroke="#4b5e50">
+    <rect x="42" y="103" width="145" height="160" rx="5"/>
+    <rect x="228" y="103" width="206" height="160" rx="5"/>
+    <rect x="475" y="103" width="145" height="160" rx="5"/>
+    <rect x="663" y="103" width="192" height="160" rx="5"/>
+  </g>
+  <g fill="#dce4d9" font-family="Arial,sans-serif" font-size="14" text-anchor="middle">
+    <text x="114" y="158"><tspan x="114">Product views</tspan><tspan x="114" dy="21">up to 7 slots</tspan><tspan x="114" dy="21">photo inputs</tspan></text>
+    <text x="331" y="148"><tspan x="331">FastAPI routes</tspan><tspan x="331" dy="21">mask + edge pipeline</tspan><tspan x="331" dy="21">SQLAlchemy records</tspan><tspan x="331" dy="21">project CRUD</tspan></text>
+    <text x="547" y="158"><tspan x="547">Inspect drawings</tspan><tspan x="547" dy="21">approve / reject</tspan><tspan x="547" dy="21">reprocess</tspan></text>
+    <text x="759" y="148"><tspan x="759">PDF generation</tspan><tspan x="759" dy="21">locked until required</tspan><tspan x="759" dy="21">views are approved</tspan><tspan x="759" dy="21">SQLite / PostgreSQL</tspan></text>
+  </g>
+  <g stroke="#b8cba9" stroke-opacity=".7" stroke-width="2" fill="none">
+    <path d="M187 183h40m207 0h41m145 0h43"/>
+    <path d="m218 176 9 7-9 7m274-7 9 7-9 7m145-7 9 7-9 7"/>
+  </g>
+  <text x="450" y="330" fill="#839087" font-family="monospace" font-size="10" text-anchor="middle" letter-spacing="1">ARCHITECTURE SUMMARIZED FROM THE PUBLIC REPOSITORY</text>
+</svg>

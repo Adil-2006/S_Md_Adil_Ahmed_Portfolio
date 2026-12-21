@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 410" role="img">
+  <defs>
+    <linearGradient id="nexus-line" x1="0" x2="1"><stop stop-color="#718a77" stop-opacity=".35"/><stop offset="1" stop-color="#bfd2b2" stop-opacity=".8"/></linearGradient>
+  </defs>
+  <rect width="900" height="410" rx="10" fill="#151917"/>
+  <g fill="#8f9b91" font-family="monospace" font-size="12" letter-spacing="1">
+    <text x="42" y="46">IMAGE INPUT</text><text x="224" y="46">SYNTHETIC RAW</text><text x="424" y="46">CLASSICAL ISP</text><text x="630" y="46">RESIDUAL MODEL</text><text x="808" y="46">OUTPUT</text>
+  </g>
+  <g fill="#1b211e" stroke="#4b5e50">
+    <rect x="32" y="104" width="122" height="168" rx="5"/>
+    <rect x="204" y="104" width="142" height="168" rx="5"/>
+    <rect x="394" y="104" width="154" height="168" rx="5"/>
+    <rect x="596" y="104" width="158" height="168" rx="5"/>
+    <rect x="802" y="104" width="66" height="168" rx="5"/>
+  </g>
+  <g fill="#dce4d9" font-family="Arial,sans-serif" font-size="14" text-anchor="middle">
+    <text x="93" y="164"><tspan x="93">sRGB</tspan><tspan x="93" dy="21">image</tspan></text>
+    <text x="275" y="154"><tspan x="275">Inverse ISP</tspan><tspan x="275" dy="20">RGGB Bayer</tspan><tspan x="275" dy="20">Poisson–Gaussian</tspan><tspan x="275" dy="20">noise</tspan></text>
+    <text x="471" y="145"><tspan x="471">White balance</tspan><tspan x="471" dy="20">Demosaic + CCM</tspan><tspan x="471" dy="20">Gamma + tone</tspan></text>
+    <text x="675" y="146"><tspan x="675">Noise-conditioned</tspan><tspan x="675" dy="20">3-stage residual</tspan><tspan x="675" dy="20">depthwise U-Net</tspan><tspan x="675" dy="20">63,347 parameters</tspan></text>
+    <text x="835" y="164"><tspan x="835">Enhanced</tspan><tspan x="835" dy="21">image</tspan></text>
+  </g>
+  <g stroke="url(#nexus-line)" stroke-width="2" fill="none">
+    <path d="M154 188h50m142 0h48m154 0h48m158 0h48"/>
+    <path d="m194 181 9 7-9 7m193-7 9 7-9 7m193-7 9 7-9 7m203-7 9 7-9 7"/>
+  </g>
+  <g fill="#a1b29d" font-family="monospace" font-size="10" text-anchor="middle">
+    <text x="179" y="302">simulate</text><text x="370" y="302">estimate noise</text><text x="572" y="302">classical foundation</text><text x="780" y="302">learn residual</text>
+  </g>
+  <path d="M33 340h834" stroke="#303a33"/>
+  <text x="450" y="373" fill="#839087" font-family="monospace" font-size="10" text-anchor="middle" letter-spacing="1">REPOSITORY-DOCUMENTED WORKFLOW · NOT TO SCALE</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 410" role="img">
+  <rect width="900" height="410" rx="10" fill="#151917"/>
+  <g fill="#8f9b91" font-family="monospace" font-size="12" letter-spacing="1">
+    <text x="72" y="53">REFLECT</text><text x="300" y="53">APPLICATION</text><text x="532" y="53">ANALYSIS</text><text x="744" y="53">HISTORY</text>
+  </g>
+  <g fill="#1b211e" stroke="#4b5e50">
+    <rect x="48" y="108" width="160" height="154" rx="5"/>
+    <rect x="276" y="108" width="160" height="154" rx="5"/>
+    <rect x="504" y="108" width="160" height="154" rx="5"/>
+    <rect x="732" y="108" width="120" height="154" rx="5"/>
+  </g>
+  <g fill="#dce4d9" font-family="Arial,sans-serif" font-size="14" text-anchor="middle">
+    <text x="128" y="169"><tspan x="128">Journal entry</tspan><tspan x="128" dy="23">Mood check-in</tspan></text>
+    <text x="356" y="169"><tspan x="356">React interface</tspan><tspan x="356" dy="23">Node / Express API</tspan></text>
+    <text x="584" y="169"><tspan x="584">Local text</tspan><tspan x="584" dy="23">sentiment function</tspan><tspan x="584" dy="23">in current source</tspan></text>
+    <text x="792" y="169"><tspan x="792">MongoDB</tspan><tspan x="792" dy="23">Mongoose</tspan></text>
+  </g>
+  <g stroke="#b8cba9" stroke-opacity=".7" stroke-width="2" fill="none">
+    <path d="M208 185h68m160 0h68m160 0h68"/>
+    <path d="m269 178 9 7-9 7m228-7 9 7-9 7m228-7 9 7-9 7"/>
+  </g>
+  <text x="450" y="323" fill="#839087" font-family="monospace" font-size="10" text-anchor="middle" letter-spacing="1">CURRENT REPOSITORY IMPLEMENTATION · NOT A CLINICAL TOOL</text>
+</svg>

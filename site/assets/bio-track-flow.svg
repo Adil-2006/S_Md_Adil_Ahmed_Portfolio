@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 410" role="img">
+  <rect width="900" height="410" rx="10" fill="#151917"/>
+  <g fill="#8f9b91" font-family="monospace" font-size="12" letter-spacing="1">
+    <text x="111" y="56">IDENTIFY</text><text x="400" y="56">MONITOR</text><text x="682" y="56">TRACE</text>
+  </g>
+  <g fill="#1b211e" stroke="#4b5e50">
+    <rect x="74" y="110" width="182" height="178" rx="5"/>
+    <rect x="359" y="110" width="182" height="178" rx="5"/>
+    <rect x="644" y="110" width="182" height="178" rx="5"/>
+  </g>
+  <g fill="#dce4d9" font-family="Arial,sans-serif" font-size="15" text-anchor="middle">
+    <text x="165" y="170"><tspan x="165">QR-based</tspan><tspan x="165" dy="23">animal identity</tspan></text>
+    <text x="450" y="170"><tspan x="450">Livestock</tspan><tspan x="450" dy="23">monitoring</tspan></text>
+    <text x="735" y="170"><tspan x="735">Product</tspan><tspan x="735" dy="23">traceability</tspan></text>
+  </g>
+  <g stroke="#b8cba9" stroke-opacity=".7" stroke-width="2" fill="none">
+    <path d="M256 199h103m182 0h103"/>
+    <path d="m350 192 9 7-9 7m278-7 9 7-9 7"/>
+  </g>
+  <text x="450" y="346" fill="#839087" font-family="monospace" font-size="10" text-anchor="middle" letter-spacing="1">CONCEPTUAL FLOW BASED ON THE SUPPLIED RÉSUMÉ · NO PUBLIC REPOSITORY FOUND</text>
+</svg>

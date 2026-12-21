@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark light">
+    <title>PatentVision-AI case study — S MD Adil Ahmed</title>
+    <meta name="description" content="How PatentVision-AI organizes product-view uploads, drawing processing, review, persistence, and patent-document generation.">
+    <link rel="canonical" href="https://adil-2006.github.io/adil-ahmed-portfolio/case-studies/patentvision-ai.html">
+    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../styles.css"><link rel="stylesheet" href="case-study.css">
+    <meta property="og:title" content="PatentVision-AI — Engineering case study">
+    <meta property="og:description" content="A Python backend supporting a structured patent illustration workflow.">
+    <meta property="og:image" content="https://adil-2006.github.io/adil-ahmed-portfolio/assets/og.png">
+  </head>
+  <body class="case-page">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="case-header"><a class="wordmark" href="../"><span class="wordmark-mark" aria-hidden="true">A</span><span>Adil Ahmed<span class="wordmark-dot">.</span></span></a><a class="back-link" href="../#work">← Back to projects</a></header>
+    <main id="main"><div class="page-shell">
+      <section class="case-hero"><p class="eyebrow">Case study / Python backend · AI application</p><h1>PatentVision-AI</h1><p class="case-subtitle">An image-to-illustration workflow with API-backed project management, drawing review, and generated patent representation documents.</p><ul class="case-meta"><li>Python</li><li>FastAPI</li><li>SQLAlchemy</li><li>OpenCV</li><li>React / Next.js</li></ul><div class="case-actions"><a class="button button-primary" href="https://github.com/Adil-2006/PatentVision-Ai" target="_blank" rel="noopener noreferrer">Explore repository <span aria-hidden="true">↗</span></a><a class="button button-quiet" href="../#contact">Discuss the project <span aria-hidden="true">↗</span></a></div></section>
+      <figure class="case-cover"><img src="../assets/patentvision-workflow.svg" alt="Repository-grounded PatentVision flow from view uploads through API processing and review to PDF output" width="900" height="410"><figcaption class="case-cover-note">Original system diagram based on the public repository’s API routes, processing modules, and review flow</figcaption></figure>
+      <div class="case-layout">
+        <article class="case-content">
+          <section><p class="eyebrow">01 / Product problem</p><h2>Turn a set of product photos into a reviewable document workflow.</h2><p>PatentVision-AI is organized around a project containing multiple product views. The current repository documents seven required view slots, processing results, user review and approval, and document generation. The application must keep those steps associated with the right project and image.</p></section>
+          <section><p class="eyebrow">02 / Backend structure</p><h2>Clear API boundaries for project work.</h2><p>The FastAPI backend exposes project create, list, retrieve, update, and delete operations. SQLAlchemy models and migrations handle persisted project, image, processing, and document metadata. Protected routes use authenticated user context for project and result access.</p><p>The image-processing route applies background removal and mask-isolated edge extraction, then exposes processing results for review. The document workflow tracks required views and their approval before allowing PDF generation.</p><ol class="flow-diagram" aria-label="PatentVision application workflow"><li><span class="flow-index">01 / UPLOAD</span><strong>Product views</strong><small>Required image slots for a project</small></li><li><span class="flow-index">02 / API</span><strong>Process &amp; persist</strong><small>FastAPI, SQLAlchemy, image pipeline</small></li><li><span class="flow-index">03 / REVIEW</span><strong>Inspect drawings</strong><small>Approve, reject, or reprocess</small></li><li><span class="flow-index">04 / DOCUMENT</span><strong>Generate PDF</strong><small>After required views are approved</small></li></ol></section>
+          <section><p class="eyebrow">03 / Database configuration</p><h2>Describe the current branch accurately.</h2><p>The current public repository defaults to <strong>SQLite</strong> for local development and normalizes PostgreSQL URLs for hosted database configurations. This portfolio and the résumé use those repository-verified database details rather than the older MySQL wording.</p><p>SQLAlchemy keeps database operations behind a shared session layer, while migrations capture schema changes as the application evolves.</p></section>
+          <section><p class="eyebrow">04 / My contribution</p><h2>Backend implementation and data handling.</h2><p>My supplied résumé describes my work as developing Python/FastAPI backend services, implementing REST endpoints for project CRUD, integrating SQLAlchemy-backed database operations, and working on backend architecture, data handling, and debugging.</p><p>The public repository provides evidence for the current API and database architecture; the personal contribution summary above is attributed to the supplied résumé.</p></section>
+          <section><p class="eyebrow">05 / Engineering decisions</p><h2>Make the workflow reviewable.</h2><ul><li>Model the required image views explicitly instead of treating uploads as an unstructured collection.</li><li>Keep processing status and review/approval state distinct; ambiguous results can be sent for review.</li><li>Gate document creation on the expected set of processed and approved views.</li><li>Keep API routes and persistence models separate from image-processing code and the web interface.</li></ul><p>These details are taken from the repository README and current backend source. No hosted demo is listed because deployment could not be verified during this audit.</p></section>
+        </article>
+        <aside class="case-sidebar" aria-label="Project details"><h2>Technology</h2><ul><li>Python</li><li>FastAPI</li><li>SQLAlchemy</li><li>SQLite</li><li>PostgreSQL</li><li>OpenCV</li><li>React</li><li>Next.js</li></ul><hr><h2>Contribution</h2><p>Backend APIs, project CRUD, data handling, and debugging (from supplied résumé).</p><hr><h2>Repository</h2><p>Public source with backend, frontend, migrations, tests, and deployment configuration.</p><a href="https://github.com/Adil-2006/PatentVision-Ai" target="_blank" rel="noopener noreferrer">Open on GitHub ↗</a></aside>
+      </div>
+    </div></main>
+    <footer class="case-footer page-shell"><span>Database claims reflect the current public branch.</span><a href="../#work">Return to selected work <span aria-hidden="true">↗</span></a></footer>
+  </body>
+</html>

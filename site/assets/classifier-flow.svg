@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 410" role="img">
+  <rect width="900" height="410" rx="10" fill="#151917"/>
+  <g fill="#8f9b91" font-family="monospace" font-size="12" letter-spacing="1">
+    <text x="70" y="55">SMS</text><text x="272" y="55">PREPROCESS</text><text x="500" y="55">FEATURES</text><text x="720" y="55">CLASSIFY</text>
+  </g>
+  <g fill="#1b211e" stroke="#4b5e50">
+    <rect x="42" y="111" width="145" height="155" rx="5"/>
+    <rect x="240" y="111" width="145" height="155" rx="5"/>
+    <rect x="438" y="111" width="145" height="155" rx="5"/>
+    <rect x="636" y="111" width="222" height="155" rx="5"/>
+  </g>
+  <g fill="#dce4d9" font-family="Arial,sans-serif" font-size="14" text-anchor="middle">
+    <text x="114" y="174"><tspan x="114">Message</tspan><tspan x="114" dy="22">dataset</tspan></text>
+    <text x="312" y="174"><tspan x="312">Text cleaning</tspan><tspan x="312" dy="22">tokenization</tspan></text>
+    <text x="510" y="174"><tspan x="510">TF-IDF</tspan><tspan x="510" dy="22">vectorization</tspan></text>
+    <text x="747" y="174"><tspan x="747">Multinomial</tspan><tspan x="747" dy="22">Naive Bayes</tspan><tspan x="747" dy="22">Spam / Ham</tspan></text>
+  </g>
+  <g stroke="#b8cba9" stroke-opacity=".7" stroke-width="2" fill="none">
+    <path d="M187 189h53m145 0h53m145 0h53"/>
+    <path d="m233 182 9 7-9 7m191-7 9 7-9 7m191-7 9 7-9 7"/>
+  </g>
+  <text x="450" y="324" fill="#839087" font-family="monospace" font-size="10" text-anchor="middle" letter-spacing="1">PIPELINE DESCRIBED IN THE PUBLIC REPOSITORY README</text>
+</svg>
