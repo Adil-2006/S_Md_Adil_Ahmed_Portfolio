@@ -47,6 +47,7 @@ test("site includes required metadata, accessible form states and keyboard suppo
   assert.match(html, /property="og:image"/);
   assert.match(html, /aria-live="polite"/);
   assert.match(html, /id="contact-submit"[^>]*disabled/);
+  assert.match(html, /id="contact-note"[^<]*<a href="mailto:smdadilahmedbtech24@rvu\.edu\.in">email me directly<\/a>/);
   assert.match(js, /event\.key === "\/"/);
   assert.match(js, /response\.ok/);
 });
