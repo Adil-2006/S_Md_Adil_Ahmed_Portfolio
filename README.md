@@ -2,6 +2,8 @@
 
 A fast, static portfolio for an AI/ML-focused computer science engineer working across machine learning, Python backend systems, and full-stack applications.
 
+**Live site:** [adil-ahmed-portfolio-iota.vercel.app](https://adil-ahmed-portfolio-iota.vercel.app)
+
 **Stack:** semantic HTML, CSS, vanilla ES modules, Node.js build/test scripts. The site has no runtime or package dependencies.
 
 ## Run locally
